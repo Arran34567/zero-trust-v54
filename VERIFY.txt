@@ -1,0 +1,3 @@
+OWNER: อารัญ คหาปนะ
+PROJECT: zero-trust-v54
+RIGHTS: สิทธิ์ขาดหนึ่งเดียว
